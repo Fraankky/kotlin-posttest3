@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvOutputTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Form Pendaftaran"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_blue_dark"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvNamaLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masukkan nama"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama"
+        android:padding="8dp"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="14dp" />
+
+    <TextView
+        android:id="@+id/tvNamaLengkapLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masukkan lengkap"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etNamaLengkap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Lengkap"
+        android:padding="8dp"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="14dp" />
+
+    <TextView
+        android:id="@+id/tvEmailLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masukkan email"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="8dp"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="14dp" />
+
+    <TextView
+        android:id="@+id/tvUmurLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masukan umur"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etUmur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Umur"
+        android:padding="8dp"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="14dp" />
+
+    <TextView
+        android:id="@+id/tvGenderLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masukan gender"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <RadioGroup
+        android:id="@+id/rgGender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="14dp">
+
+        <RadioButton
+            android:id="@+id/rbLakiLaki"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Laki-laki"
+            android:padding="8dp" />
+
+        <RadioButton
+            android:id="@+id/rbPerempuan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Perempuan"
+            android:padding="8dp" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvPasswordLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masukan password"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:padding="8dp"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="14dp"
+        android:inputType="textPassword"/>
+
+    <TextView
+        android:id="@+id/tvConfirmPasswordLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Konfirmasi password"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Konfirmasi Password"
+        android:padding="8dp"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="14dp"
+        android:inputType="textPassword"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="login"
+        android:textAllCaps="false"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvFeedback"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="14sp"
+        android:textColor="@android:color/holo_green_dark"
+        android:visibility="gone" />
+
+</LinearLayout>
